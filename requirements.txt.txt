@@ -1,0 +1,10 @@
+tensorflow==2.15.0
+mediapipe
+opencv-python
+numpy
+scikit-learn
+matplotlib
+scipy
+seaborn
+pydot
+graphviz
