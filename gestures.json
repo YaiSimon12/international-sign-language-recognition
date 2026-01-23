@@ -1,0 +1,51 @@
+{
+  "gestures": [
+    "A",
+    "AFternoon",
+    "Age",
+    "B",
+    "Boy",
+    "C",
+    "Country",
+    "D",
+    "E",
+    "F",
+    "G",
+    "Girl",
+    "Good Morning",
+    "H",
+    "How",
+    "I",
+    "J",
+    "K",
+    "L",
+    "Name",
+    "Night",
+    "O",
+    "R",
+    "S",
+    "T",
+    "Time",
+    "Today",
+    "Tomorrow",
+    "U",
+    "V",
+    "W",
+    "What",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "model_info": {
+    "model_name": "ISL_LSTM_Model",
+    "version": "2.0",
+    "trained_date": "2026-01-23",
+    "total_gestures": 35,
+    "max_frames": 30,
+    "input_shape": [
+      30,
+      258
+    ]
+  },
+  "notes": "Auto-generated config file. Gestures are in alphabetical order matching MP_Data folder structure."
+}
