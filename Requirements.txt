@@ -1,0 +1,18 @@
+streamlit==1.31.0
+tensorflow==2.15.0
+mediapipe==0.10.9
+opencv-python-headless==4.8.1.78
+numpy==1.24.3
+Pillow==10.2.0
+```
+
+### 2. **File Structure:**
+```
+your_project/
+├── app.py (the Streamlit code above)
+├── requirements.txt
+├── my_ISLRS_model2.keras (your model file)
+└── MP_Data/ (your gesture data folder)
+    ├── hello/
+    ├── thanks/
+    └── ...
