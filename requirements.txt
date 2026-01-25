@@ -1,8 +1,6 @@
 streamlit
-opencv-python-headless
+tensorflow==2.13.0
 mediapipe==0.10.7
+opencv-python-headless
 numpy
-tensorflow
-scikit-learn
-matplotlib
 Pillow
